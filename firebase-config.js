@@ -7,3 +7,6 @@ window.NEST_FIREBASE_CONFIG = {
   messagingSenderId: "859584107953",
   appId: "1:859584107953:web:723f68d8d0548489719990"
 };
+
+// Telegram bot username (without @) for alerts when the app is closed.
+window.NEST_TELEGRAM_BOT = "GreenNestBot";
