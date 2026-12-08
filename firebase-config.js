@@ -1,10 +1,9 @@
-// Paste your values from Firebase console → Project settings → Your apps → Web app.
-// These are public identifiers, not passwords. Security comes from firestore.rules.
+// Firebase web config for Nest (public identifiers, not passwords; access is protected by firestore.rules).
 window.NEST_FIREBASE_CONFIG = {
-  apiKey: "PASTE_HERE",
-  authDomain: "PASTE_HERE",
-  projectId: "PASTE_HERE",
-  storageBucket: "PASTE_HERE",
-  messagingSenderId: "PASTE_HERE",
-  appId: "PASTE_HERE"
+  apiKey: "AIzaSyD1OnehlMcKIPG2Rg6wDMiMR_XkQnzIb9Q",
+  authDomain: "nest-green-9bbeb.firebaseapp.com",
+  projectId: "nest-green-9bbeb",
+  storageBucket: "nest-green-9bbeb.firebasestorage.app",
+  messagingSenderId: "859584107953",
+  appId: "1:859584107953:web:723f68d8d0548489719990"
 };
